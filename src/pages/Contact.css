@@ -1,0 +1,110 @@
+/* Contact.css */
+
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f7ff, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-card {
+  max-width: 900px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  border: 1px solid #eaeaea;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.contact-card h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.contact-card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.contact-card p {
+  color: #4b5563;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  text-align: left;
+  margin-top: 30px;
+}
+
+.contact-section h3 {
+  font-size: 1.3rem;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.contact-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #4b5563;
+}
+
+.contact-section li {
+  margin-bottom: 6px;
+}
+
+.contact-details p {
+  margin-bottom: 8px;
+  color: #4b5563;
+}
+
+.contact-details strong {
+  color: #1e293b;
+}
+
+.contact-footer {
+  border-top: 1px solid #e2e8f0;
+  margin-top: 40px;
+  padding-top: 30px;
+}
+
+.contact-footer h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.contact-footer button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-footer button:hover {
+  background-color: #1e40af;
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+}

@@ -1,38 +1,205 @@
-.App {
-  text-align: center;
+/* Global */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Navbar */
+.navbar {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 18px 60px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+.logo span {
+  color: #007bff;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links li:hover {
+  color: #007bff;
+  transform: scale(1.1);
+}
+.btn {
+  background: #007bff;
+  padding: 8px 20px;
+  border-radius: 25px;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* Hero Section */
+.hero {
+  height: 85vh;
+  background: linear-gradient(120deg, #007bff 0%, #6610f2 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-text h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.hero-text p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 10px auto;
+}
+.explore-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border: none;
+  background: white;
+  color: #007bff;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.explore-btn:hover {
+  background: #ffb703;
+  color: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Courses */
+.courses {
+  padding: 80px 60px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.courses h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+.course-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+.course-card:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.icon {
+  font-size: 40px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+.enroll-btn {
+  margin-top: 15px;
+  background: #007bff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.enroll-btn:hover {
+  background: #6610f2;
+}
+
+/* Join Section */
+.join {
+  background: linear-gradient(120deg, #6610f2, #007bff);
+  color: white;
+  text-align: center;
+  padding: 80px 30px;
+}
+.join h2 {
+  font-size: 36px;
+}
+.join-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: white;
+  color: #007bff;
+  font-weight: bold;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.join-btn:hover {
+  background: #ffb703;
+  color: white;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Tester codes underneath */
+
+.page {
+  text-align: center;
+  padding: 80px 20px;
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+  margin: 0 auto;
+}
+.login-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.login-form .btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.login-form .btn:hover {
+  background: #6610f2;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+  color: #222;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.page {
+  padding: 50px 10%;
+  transition: all 0.3s ease-in-out;
 }

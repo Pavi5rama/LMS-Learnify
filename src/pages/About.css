@@ -1,0 +1,185 @@
+/* About.css */
+
+.about-page {
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+  background: #f9fafc;
+  overflow-x: hidden;
+}
+
+/* ===== Hero Section ===== */
+.about-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  text-align: left;
+}
+
+.hero-content {
+  max-width: 500px;
+  animation: fadeInLeft 1s ease-in;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #ffce2e;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.enroll-btn {
+  background-color: #ffce2e;
+  color: #1e293b;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.enroll-btn:hover {
+  background-color: #facc15;
+  transform: translateY(-3px);
+}
+
+.hero-image img {
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  animation: fadeInRight 1s ease-in;
+}
+
+/* ===== About Info ===== */
+.about-info {
+  max-width: 900px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.about-info h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2563eb;
+}
+
+.about-info p {
+  font-size: 1.1rem;
+  color: #334155;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+/* ===== Highlights Section ===== */
+.about-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 40px;
+  background-color: #ffffff;
+}
+
+.highlight-card {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 16px;
+  width: 300px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  background-color: #e0f2fe;
+}
+
+.highlight-card h3 {
+  color: #2563eb;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+/* ===== CTA Section ===== */
+.cta-section {
+  text-align: center;
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+  color: white;
+  padding: 80px 20px;
+}
+
+.cta-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.7;
+}
+
+.cta-btn {
+  background-color: #ffce2e;
+  color: #1e293b;
+  padding: 14px 36px;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #facc15;
+  transform: scale(1.05);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .about-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 90%;
+    margin-top: 30px;
+  }
+
+  .about-highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .highlight-card {
+    width: 90%;
+  }
+}
